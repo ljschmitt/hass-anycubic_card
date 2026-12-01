@@ -10,6 +10,8 @@ Anycubic Cloud integration 0.4.9 serves this card as a Lovelace resource at `/an
 
 ## Release status
 
+- Stable **v0.5.2** matches integration **v0.5.2** and its bundled card. The integration fixes Kobra X internal spool 4 selection and cloud/upload printing without an external ACE. Existing X numbering with one/two ACEs (4–7 and 8–11), other models, card settings and entity IDs are preserved. Update through Marketplace; bundled-card users only need the integration update. Hardware print confirmation for the rack-only X remains pending in [integration #52](https://github.com/ljschmitt/hass-anycubic_cloud_v3/issues/52).
+
 - Stable **v0.5.1** matches integration **v0.5.1**. Unknown or invalid spool-fill labels are hidden; verified percentages from 0 to 100 remain visible. Material names, colors and controls are preserved. Includes the model-specific Kobra 2 Max camera fixes from the beta series; reporter confirmation of the automatic first-start retry remains pending in integration #31. Update the integration alone if you use its bundled card.
 
 - Beta v0.5.1-beta.3 matches integration v0.5.1-beta.3 and retries a Kobra 2 Max camera startup timeout once with a fresh session. The browser console identifies the pending startup stage.
