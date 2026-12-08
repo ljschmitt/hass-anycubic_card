@@ -165,3 +165,5 @@ Integration fork:
   [ljschmitt/hass-anycubic_card/issues](https://github.com/ljschmitt/hass-anycubic_card/issues)
 - For integration, entity, MQTT, file, camera-panel, or printer-support problems, use:
   [ljschmitt/hass-anycubic_cloud_v3/issues](https://github.com/ljschmitt/hass-anycubic_cloud_v3/issues)
+
+If the integration-bundled resource stays cached after updating, use a versioned URL such as `/anycubic-cloud-card.js?v=0.5.4` and reload the browser. Existing card settings do not need to change. Marketplace-managed standalone resources retain their own version parameter.
