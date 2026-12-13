@@ -10,6 +10,8 @@ Anycubic Cloud integration 0.4.9 serves this card as a Lovelace resource at `/an
 
 ## Release status
 
+- Stable **v0.5.6** matches integration **v0.5.6**, which passes the validated cloud session to account reloads once to avoid a rate-limited second login. Card behavior and stored settings are unchanged. Update the integration through Marketplace and restart HA; bundled-card users do not need this separate package.
+
 - Stable **v0.5.5** matches integration **v0.5.5**, which reloads the account after successful token reauthentication even when the accepted token was already saved. Card behavior, entity IDs and stored settings are unchanged. Update the integration through Marketplace and restart HA; bundled-card users do not need this separate package.
 
 - Stable **v0.5.4** requires matching integration **v0.5.4**, which supplies the lazily loaded Agora SDK at `/anycubic-cloud-agora-sdk.mjs`. Ordinary card loading no longer initializes the SDK; actual Agora playback still requires HTTPS or localhost. Kinesis and local cameras, entity IDs and stored card settings are preserved. Update the integration first through Marketplace. Bundled-card users only need the integration update; this repository provides the matching optional standalone module. The rack-only X fix from [integration #52](https://github.com/ljschmitt/hass-anycubic_cloud_v3/issues/52) was confirmed with stable 0.5.3.
