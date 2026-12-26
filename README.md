@@ -10,6 +10,8 @@ Anycubic Cloud integration 0.4.9 serves this card as a Lovelace resource at `/an
 
 ## Release status
 
+- Beta **v0.5.7-beta.2** matches integration **v0.5.7-beta.2** and fixes offline/startup statistics in the shared panel/card frontend. Missing or invalid progress/durations display a dash; real zero and valid values remain visible. Animation geometry stays finite and timers recover when data returns. ACE/rack mapping, entity IDs and stored card settings are preserved. Update the integration first and restart HA. Bundled-card users receive the updated module with the integration.
+
 - Beta **v0.5.7-beta.1** matches integration **v0.5.7-beta.1**, which adds optional print-start settings, handles scalar filament totals during upload, and invalidates pending local/USB print preparation on printer changes. This module is rebuilt from the same shared frontend source. ACE mappings, hardware selections, entity IDs and stored card settings are preserved. Update the integration first through Marketplace and restart HA. Bundled-card users only need the integration update. [Project website](https://schmittapps.de/anycubic_ha_cloud/).
 
 - Stable **v0.5.6** matches integration **v0.5.6**, which passes the validated cloud session to account reloads once to avoid a rate-limited second login. Card behavior and stored settings are unchanged. Update the integration through Marketplace and restart HA; bundled-card users do not need this separate package.
