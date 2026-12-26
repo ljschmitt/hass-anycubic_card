@@ -10,6 +10,8 @@ Anycubic Cloud integration 0.4.9 serves this card as a Lovelace resource at `/an
 
 ## Release status
 
+- Beta **v0.5.7-beta.1** matches integration **v0.5.7-beta.1**, which adds optional print-start settings, handles scalar filament totals during upload, and invalidates pending local/USB print preparation on printer changes. This module is rebuilt from the same shared frontend source. ACE mappings, hardware selections, entity IDs and stored card settings are preserved. Update the integration first through Marketplace and restart HA. Bundled-card users only need the integration update. [Project website](https://schmittapps.de/anycubic_ha_cloud/).
+
 - Stable **v0.5.6** matches integration **v0.5.6**, which passes the validated cloud session to account reloads once to avoid a rate-limited second login. Card behavior and stored settings are unchanged. Update the integration through Marketplace and restart HA; bundled-card users do not need this separate package.
 
 - Stable **v0.5.5** matches integration **v0.5.5**, which reloads the account after successful token reauthentication even when the accepted token was already saved. Card behavior, entity IDs and stored settings are unchanged. Update the integration through Marketplace and restart HA; bundled-card users do not need this separate package.
