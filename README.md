@@ -10,6 +10,8 @@ Anycubic Cloud integration 0.4.9 serves this card as a Lovelace resource at `/an
 
 ## Release status
 
+- Beta **v0.5.7-beta.5** matches [integration **v0.5.7-beta.5**](https://github.com/ljschmitt/hass-anycubic_cloud_v3/releases/tag/v0.5.7-beta.5). All printers reporting “Leveling” now keep print details visible with an amber dot, even when “Always show” is off. Print-start options and entity IDs are unchanged. After active prints finish, update the integration in Marketplace and restart Home Assistant. Only installations using the standalone module need this extra update.
+
 - Beta **v0.5.7-beta.4** matches [integration **v0.5.7-beta.4**](https://github.com/ljschmitt/hass-anycubic_cloud_v3/releases/tag/v0.5.7-beta.4). Online, available printers without job data show “Ready” and a green dot when no active or paused job is reported. The card preserves real job states and zeroes, and shows a dash for missing temperatures, projects, layers and fan speeds. Update the integration first in Marketplace and restart Home Assistant. Only standalone users need this additional update. Refresh the dashboard to load the new code. Keep existing settings and entity IDs.
 
 - Beta **v0.5.7-beta.2** matches integration **v0.5.7-beta.2** and fixes offline/startup statistics in the shared panel/card frontend. Missing or invalid progress/durations display a dash; real zero and valid values remain visible. Animation geometry stays finite and timers recover when data returns. ACE/rack mapping, entity IDs and stored card settings are preserved. Update the integration first and restart HA. Bundled-card users receive the updated module with the integration.
